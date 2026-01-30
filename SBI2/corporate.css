@@ -1,0 +1,46 @@
+.corporate-main {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.corporate-hero {
+    background-color: #0056a6;
+    color: white;
+    padding: 40px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.corporate-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.corporate-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    flex: 1;
+    min-width: 250px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.service-card i {
+    font-size: 2.5rem;
+    color: #0056a6;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #003366;
+    margin-bottom: 10px;
+}
